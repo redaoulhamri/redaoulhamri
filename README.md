@@ -8,6 +8,7 @@ I'm a **Python Developer** passionate about building robust applications and sol
 
 **Languages & Frameworks:**
 - Python (Flask, Django, CustomTkinter)
+- HTML & CSS (familiar, though not my primary focus)
 - Currently learning: C & C++
 
 **What I Do:**
